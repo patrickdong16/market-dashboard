@@ -1,42 +1,42 @@
 {
-  "updated_at": "2026-12-12T03:22:34.572778",
+  "updated_at": "2026-12-12T18:41:04.915773",
   "assets": {
     "GC=F": {
-      "price": 3753.39990234375,
-      "change_pct": 0.2028899945687869,
+      "price": 3743.699951171875,
+      "change_pct": -0.05606539668093113,
       "prev_close": 3745.800048828125,
       "name": "黄金",
-      "updated": "2026-12-12T03:22:35.161852",
+      "updated": "2026-12-12T18:41:05.556239",
       "unit": "USD/oz",
       "icon": "🥇",
       "category": "metals"
     },
     "SI=F": {
-      "price": 43.8849983215332,
-      "change_pct": -0.04100302131183949,
+      "price": 43.29199981689453,
+      "change_pct": -1.3917045822244822,
       "prev_close": 43.90299987792969,
       "name": "白银",
-      "updated": "2026-12-12T03:22:35.323358",
+      "updated": "2026-12-12T18:41:05.776610",
       "unit": "USD/oz",
       "icon": "🥈",
       "category": "metals"
     },
     "HG=F": {
-      "price": 5.488500118255615,
-      "change_pct": 0.2465792485516561,
+      "price": 5.388999938964844,
+      "change_pct": -1.5707756559951234,
       "prev_close": 5.474999904632568,
       "name": "铜",
-      "updated": "2026-12-12T03:22:35.481160",
+      "updated": "2026-12-12T18:41:05.991341",
       "unit": "USD/吨",
       "icon": "🔶",
       "category": "metals"
     },
     "NICK.L": {
-      "price": NaN,
-      "change_pct": NaN,
+      "price": 13.109999656677246,
+      "change_pct": -0.5876803285137737,
       "prev_close": 13.1875,
       "name": "镍",
-      "updated": "2026-12-12T03:22:35.646108",
+      "updated": "2026-12-12T18:41:06.165025",
       "unit": "USD (ETC)",
       "icon": "⚙️",
       "category": "metals"
@@ -46,17 +46,17 @@
       "change_pct": -0.11268703688116809,
       "prev_close": 44.369998931884766,
       "name": "稀土ETF",
-      "updated": "2026-12-12T03:22:35.823707",
+      "updated": "2026-12-12T18:41:06.355255",
       "unit": "USD",
       "icon": "💎",
       "category": "metals"
     },
     "CL=F": {
-      "price": 76.94999694824219,
-      "change_pct": -6.055434613735257,
+      "price": 77.19999694824219,
+      "change_pct": -5.750221588679995,
       "prev_close": 81.91000366210938,
       "name": "WTI原油",
-      "updated": "2026-12-12T03:22:35.981941",
+      "updated": "2026-12-12T18:41:06.515416",
       "unit": "USD/bbl",
       "icon": "🛢️",
       "category": "commodities"
@@ -64,19 +64,19 @@
     "BTCUSDT": {
       "error": true,
       "name": "BTC",
-      "updated": "2026-12-12T03:22:36.101873"
+      "updated": "2026-12-12T18:41:06.616171"
     },
     "ETHUSDT": {
       "error": true,
       "name": "ETH",
-      "updated": "2026-12-12T03:22:36.152971"
+      "updated": "2026-12-12T18:41:06.653731"
     },
     "CNY=X": {
       "price": 6.672299861907959,
       "change_pct": -0.0868547505671371,
       "prev_close": 6.678100109100342,
       "name": "USD/CNY",
-      "updated": "2026-12-12T03:22:36.314223",
+      "updated": "2026-12-12T18:41:06.972749",
       "unit": "",
       "icon": "🇨🇳",
       "category": "fx"
@@ -86,7 +86,7 @@
       "change_pct": 0.2892742342473414,
       "prev_close": 161.093994140625,
       "name": "USD/JPY",
-      "updated": "2026-12-12T03:22:36.488697",
+      "updated": "2026-12-12T18:41:07.194468",
       "unit": "",
       "icon": "🇯🇵",
       "category": "fx"
@@ -96,7 +96,7 @@
       "change_pct": -1.194581720189797,
       "prev_close": 1.0892059803009033,
       "name": "EUR/USD",
-      "updated": "2026-12-12T03:22:36.653130",
+      "updated": "2026-12-12T18:41:07.352118",
       "unit": "",
       "icon": "🇪🇺",
       "category": "fx"
