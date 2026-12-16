@@ -1,112 +1,102 @@
 {
-  "updated_at": "2026-12-16T14:44:22.053905",
+  "updated_at": "2026-12-16T22:22:53.926203",
   "assets": {
     "GC=F": {
-      "price": 3666.699951171875,
-      "change_pct": -1.9100651298541242,
+      "price": 3676.5,
+      "change_pct": -1.647898559347638,
       "prev_close": 3738.10009765625,
       "name": "黄金",
-      "updated": "2026-12-16T14:44:22.524522",
+      "updated": "2026-12-16T22:22:54.523604",
       "unit": "USD/oz",
       "icon": "🥇",
       "category": "metals"
     },
     "SI=F": {
-      "price": 42.31999969482422,
-      "change_pct": -1.4392846300961653,
+      "price": 42.54999923706055,
+      "change_pct": -0.9036296305443731,
       "prev_close": 42.9379997253418,
       "name": "白银",
-      "updated": "2026-12-16T14:44:22.662226",
+      "updated": "2026-12-16T22:22:54.692939",
       "unit": "USD/oz",
       "icon": "🥈",
       "category": "metals"
     },
     "HG=F": {
-      "price": 5.343999862670898,
-      "change_pct": 1.9166515784186795,
+      "price": 5.336999893188477,
+      "change_pct": 1.783153549015102,
       "prev_close": 5.243500232696533,
       "name": "铜",
-      "updated": "2026-12-16T14:44:22.802722",
+      "updated": "2026-12-16T22:22:54.854395",
       "unit": "USD/吨",
       "icon": "🔶",
       "category": "metals"
     },
     "NICK.L": {
-      "price": 12.9350004196167,
-      "change_pct": 0.03867064441534824,
+      "price": 12.819999694824219,
+      "change_pct": -0.8507394257951417,
       "prev_close": 12.930000305175781,
       "name": "镍",
-      "updated": "2026-12-16T14:44:22.933303",
+      "updated": "2026-12-16T22:22:55.030403",
       "unit": "USD (ETC)",
       "icon": "⚙️",
       "category": "metals"
     },
     "REMX": {
-      "price": 44.72999954223633,
-      "change_pct": 1.5667543423363306,
+      "price": 44.79999923706055,
+      "change_pct": 1.7257000584331228,
       "prev_close": 44.040000915527344,
       "name": "稀土ETF",
-      "updated": "2026-12-16T14:44:23.079006",
+      "updated": "2026-12-16T22:22:55.217099",
       "unit": "USD",
       "icon": "💎",
       "category": "metals"
     },
     "CL=F": {
-      "price": 78.18000030517578,
-      "change_pct": 2.760250293874082,
+      "price": 78.72000122070312,
+      "change_pct": 3.470030659976707,
       "prev_close": 76.08000183105469,
       "name": "WTI原油",
-      "updated": "2026-12-16T14:44:23.243007",
+      "updated": "2026-12-16T22:22:55.393470",
       "unit": "USD/bbl",
       "icon": "🛢️",
       "category": "commodities"
     },
     "BTCUSDT": {
-      "price": 43474.63,
-      "change_pct": -3.553,
-      "prev_close": 44306.35,
+      "error": true,
       "name": "BTC",
-      "updated": "2026-12-16T14:44:23.748563",
-      "unit": "USD",
-      "icon": "₿",
-      "category": "crypto"
+      "updated": "2026-12-16T22:22:55.558868"
     },
     "ETHUSDT": {
-      "price": 1342.03,
-      "change_pct": -3.354,
-      "prev_close": 1381.24,
+      "error": true,
       "name": "ETH",
-      "updated": "2026-12-16T14:44:24.187211",
-      "unit": "USD",
-      "icon": "Ξ",
-      "category": "crypto"
+      "updated": "2026-12-16T22:22:55.644216"
     },
     "CNY=X": {
-      "price": 6.69950008392334,
-      "change_pct": 0.32045004527314586,
+      "price": 6.701399803161621,
+      "change_pct": 0.34889704677425354,
       "prev_close": 6.678100109100342,
       "name": "USD/CNY",
-      "updated": "2026-12-16T14:44:24.309350",
+      "updated": "2026-12-16T22:22:55.810813",
       "unit": "",
       "icon": "🇨🇳",
       "category": "fx"
     },
     "JPY=X": {
-      "price": 161.9429931640625,
-      "change_pct": 0.11189263438577057,
+      "price": 162.13499450683594,
+      "change_pct": 0.23058636381387299,
       "prev_close": 161.76199340820312,
       "name": "USD/JPY",
-      "updated": "2026-12-16T14:44:24.422622",
+      "updated": "2026-12-16T22:22:55.981660",
       "unit": "",
       "icon": "🇯🇵",
       "category": "fx"
     },
     "EURUSD=X": {
-      "price": 1.0699764490127563,
-      "change_pct": -0.4044578916059508,
+      "price": 1.0676915645599365,
+      "change_pct": -0.6171394940314998,
       "prev_close": 1.0743216276168823,
       "name": "EUR/USD",
-      "updated": "2026-12-16T14:44:24.578211",
+      "updated": "2026-12-16T22:22:56.151706",
       "unit": "",
       "icon": "🇪🇺",
       "category": "fx"
@@ -114,7 +104,7 @@
   },
   "meta": {
     "total_assets": 11,
-    "successful_fetches": 11,
-    "failed_fetches": 0
+    "successful_fetches": 9,
+    "failed_fetches": 2
   }
 }
