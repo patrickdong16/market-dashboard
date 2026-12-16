@@ -1,32 +1,32 @@
 {
-  "updated_at": "2026-12-15T07:57:30.907125",
+  "updated_at": "2026-12-16T03:28:40.824726",
   "assets": {
     "GC=F": {
-      "price": 3732.60009765625,
-      "change_pct": 1.1654379570109765,
+      "price": 3711.300048828125,
+      "change_pct": 0.5881382967671616,
       "prev_close": 3689.60009765625,
       "name": "黄金",
-      "updated": "2026-12-15T07:57:31.262846",
+      "updated": "2026-12-16T03:28:41.365872",
       "unit": "USD/oz",
       "icon": "🥇",
       "category": "metals"
     },
     "SI=F": {
-      "price": 43.06999969482422,
-      "change_pct": 3.2111194998495787,
+      "price": 42.81999969482422,
+      "change_pct": 2.612030109141662,
       "prev_close": 41.72999954223633,
       "name": "白银",
-      "updated": "2026-12-15T07:57:31.377647",
+      "updated": "2026-12-16T03:28:41.549409",
       "unit": "USD/oz",
       "icon": "🥈",
       "category": "metals"
     },
     "HG=F": {
-      "price": 5.331999778747559,
-      "change_pct": 1.8529062609218252,
+      "price": 5.357500076293945,
+      "change_pct": 2.340017949480038,
       "prev_close": 5.235000133514404,
       "name": "铜",
-      "updated": "2026-12-15T07:57:31.522968",
+      "updated": "2026-12-16T03:28:41.732114",
       "unit": "USD/吨",
       "icon": "🔶",
       "category": "metals"
@@ -34,29 +34,29 @@
     "NICK.L": {
       "price": NaN,
       "change_pct": NaN,
-      "prev_close": 13.109999656677246,
+      "prev_close": 12.952500343322754,
       "name": "镍",
-      "updated": "2026-12-15T07:57:31.637923",
+      "updated": "2026-12-16T03:28:41.925355",
       "unit": "USD (ETC)",
       "icon": "⚙️",
       "category": "metals"
     },
     "REMX": {
-      "price": 44.220001220703125,
-      "change_pct": -0.22562832763911725,
-      "prev_close": 44.31999969482422,
+      "price": NaN,
+      "change_pct": NaN,
+      "prev_close": 44.220001220703125,
       "name": "稀土ETF",
-      "updated": "2026-12-15T07:57:31.770377",
+      "updated": "2026-12-16T03:28:42.137632",
       "unit": "USD",
       "icon": "💎",
       "category": "metals"
     },
     "CL=F": {
-      "price": 77.7300033569336,
-      "change_pct": 0.2709065053680843,
+      "price": 76.63999938964844,
+      "change_pct": -1.1351874245684428,
       "prev_close": 77.5199966430664,
       "name": "WTI原油",
-      "updated": "2026-12-15T07:57:31.883329",
+      "updated": "2026-12-16T03:28:42.324824",
       "unit": "USD/bbl",
       "icon": "🛢️",
       "category": "commodities"
@@ -64,39 +64,39 @@
     "BTCUSDT": {
       "error": true,
       "name": "BTC",
-      "updated": "2026-12-15T07:57:32.016524"
+      "updated": "2026-12-16T03:28:42.500883"
     },
     "ETHUSDT": {
       "error": true,
       "name": "ETH",
-      "updated": "2026-12-15T07:57:32.091247"
+      "updated": "2026-12-16T03:28:42.584465"
     },
     "CNY=X": {
-      "price": 6.698400020599365,
-      "change_pct": 0.30397734636173634,
+      "price": 6.709499835968018,
+      "change_pct": 0.4701895202931583,
       "prev_close": 6.678100109100342,
       "name": "USD/CNY",
-      "updated": "2026-12-15T07:57:32.372142",
+      "updated": "2026-12-16T03:28:42.767731",
       "unit": "",
       "icon": "🇨🇳",
       "category": "fx"
     },
     "JPY=X": {
-      "price": 161.8350067138672,
-      "change_pct": 0.263306512679041,
-      "prev_close": 161.41000366210938,
+      "price": 161.93299865722656,
+      "change_pct": 0.10571410837643995,
+      "prev_close": 161.76199340820312,
       "name": "USD/JPY",
-      "updated": "2026-12-15T07:57:32.480228",
+      "updated": "2026-12-16T03:28:42.952818",
       "unit": "",
       "icon": "🇯🇵",
       "category": "fx"
     },
     "EURUSD=X": {
-      "price": 1.0738831758499146,
-      "change_pct": -0.42740989800767165,
-      "prev_close": 1.0784927606582642,
+      "price": 1.0746910572052002,
+      "change_pct": 0.03438724296534545,
+      "prev_close": 1.0743216276168823,
       "name": "EUR/USD",
-      "updated": "2026-12-15T07:57:32.582276",
+      "updated": "2026-12-16T03:28:43.134142",
       "unit": "",
       "icon": "🇪🇺",
       "category": "fx"
