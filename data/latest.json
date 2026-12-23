@@ -1,32 +1,32 @@
 {
-  "updated_at": "2026-12-23T00:04:42.124659",
+  "updated_at": "2026-12-23T05:53:53.737958",
   "assets": {
     "GC=F": {
-      "price": 3619.0,
-      "change_pct": -0.46480658977592026,
-      "prev_close": 3635.89990234375,
+      "price": 3606.199951171875,
+      "change_pct": -0.030496427836863196,
+      "prev_close": 3607.300048828125,
       "name": "黄金",
-      "updated": "2026-12-23T00:04:42.442625",
+      "updated": "2026-12-23T05:53:53.996513",
       "unit": "USD/oz",
       "icon": "🥇",
       "category": "metals"
     },
     "SI=F": {
-      "price": 41.775001525878906,
-      "change_pct": -0.3577763003250022,
-      "prev_close": 41.92499923706055,
+      "price": 41.17499923706055,
+      "change_pct": 0.4831931110723221,
+      "prev_close": 40.97700119018555,
       "name": "白银",
-      "updated": "2026-12-23T00:04:42.550691",
+      "updated": "2026-12-23T05:53:54.097881",
       "unit": "USD/oz",
       "icon": "🥈",
       "category": "metals"
     },
     "HG=F": {
-      "price": 5.488500118255615,
-      "change_pct": 1.338630545840331,
-      "prev_close": 5.415999889373779,
+      "price": 5.440000057220459,
+      "change_pct": 0.9557361335388226,
+      "prev_close": 5.388500213623047,
       "name": "铜",
-      "updated": "2026-12-23T00:04:42.704310",
+      "updated": "2026-12-23T05:53:54.239353",
       "unit": "USD/吨",
       "icon": "🔶",
       "category": "metals"
@@ -36,27 +36,27 @@
       "change_pct": NaN,
       "prev_close": 12.989999771118164,
       "name": "镍",
-      "updated": "2026-12-23T00:04:42.814478",
+      "updated": "2026-12-23T05:53:54.410993",
       "unit": "USD (ETC)",
       "icon": "⚙️",
       "category": "metals"
     },
     "REMX": {
-      "price": 46.59000015258789,
-      "change_pct": 1.4369689593442807,
+      "price": NaN,
+      "change_pct": NaN,
       "prev_close": 45.93000030517578,
       "name": "稀土ETF",
-      "updated": "2026-12-23T00:04:42.951801",
+      "updated": "2026-12-23T05:53:54.542324",
       "unit": "USD",
       "icon": "💎",
       "category": "metals"
     },
     "CL=F": {
-      "price": 84.31999969482422,
-      "change_pct": 2.904560876868243,
-      "prev_close": 81.94000244140625,
+      "price": 83.77999877929688,
+      "change_pct": -0.6639762661955029,
+      "prev_close": 84.33999633789062,
       "name": "WTI原油",
-      "updated": "2026-12-23T00:04:43.072891",
+      "updated": "2026-12-23T05:53:54.640173",
       "unit": "USD/bbl",
       "icon": "🛢️",
       "category": "commodities"
@@ -64,39 +64,39 @@
     "BTCUSDT": {
       "error": true,
       "name": "BTC",
-      "updated": "2026-12-23T00:04:43.336181"
+      "updated": "2026-12-23T05:53:54.730911"
     },
     "ETHUSDT": {
       "error": true,
       "name": "ETH",
-      "updated": "2026-12-23T00:04:43.438913"
+      "updated": "2026-12-23T05:53:54.753362"
     },
     "CNY=X": {
-      "price": 6.7052001953125,
-      "change_pct": 0.0,
+      "price": 6.707799911499023,
+      "change_pct": 0.038771641573667824,
       "prev_close": 6.7052001953125,
       "name": "USD/CNY",
-      "updated": "2026-12-23T00:04:43.552918",
+      "updated": "2026-12-23T05:53:54.871498",
       "unit": "",
       "icon": "🇨🇳",
       "category": "fx"
     },
     "JPY=X": {
-      "price": 161.5919952392578,
-      "change_pct": -0.06184975303980589,
+      "price": 161.70700073242188,
+      "change_pct": 0.009276519261234238,
       "prev_close": 161.69200134277344,
       "name": "USD/JPY",
-      "updated": "2026-12-23T00:04:43.675752",
+      "updated": "2026-12-23T05:53:54.976222",
       "unit": "",
       "icon": "🇯🇵",
       "category": "fx"
     },
     "EURUSD=X": {
-      "price": 1.0705492496490479,
-      "change_pct": -0.010699915903782704,
+      "price": 1.0681477785110474,
+      "change_pct": -0.234997320567365,
       "prev_close": 1.0706638097763062,
       "name": "EUR/USD",
-      "updated": "2026-12-23T00:04:43.813863",
+      "updated": "2026-12-23T05:53:55.085681",
       "unit": "",
       "icon": "🇪🇺",
       "category": "fx"
