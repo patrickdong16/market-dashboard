@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-31T22:59:48.878636",
+  "updated_at": "2027-01-01T03:37:58.293884",
   "assets": {
     "GC=F": {
       "price": 3588.89990234375,
       "change_pct": 1.5649706576638087,
       "prev_close": 3533.60009765625,
       "name": "黄金",
-      "updated": "2026-12-31T22:59:49.148173",
+      "updated": "2027-01-01T03:37:58.595664",
       "unit": "USD/oz",
       "icon": "🥇",
       "category": "metals"
@@ -16,7 +16,7 @@
       "change_pct": 5.626465592942782,
       "prev_close": 40.27399826049805,
       "name": "白银",
-      "updated": "2026-12-31T22:59:49.267101",
+      "updated": "2027-01-01T03:37:58.738066",
       "unit": "USD/oz",
       "icon": "🥈",
       "category": "metals"
@@ -26,17 +26,17 @@
       "change_pct": 10.924991253230774,
       "prev_close": 5.432499885559082,
       "name": "铜",
-      "updated": "2026-12-31T22:59:49.378380",
+      "updated": "2027-01-01T03:37:58.873257",
       "unit": "USD/吨",
       "icon": "🔶",
       "category": "metals"
     },
     "NICK.L": {
-      "price": 12.680000305175781,
-      "change_pct": 0.9554130696656787,
+      "price": NaN,
+      "change_pct": NaN,
       "prev_close": 12.5600004196167,
       "name": "镍",
-      "updated": "2026-12-31T22:59:49.559696",
+      "updated": "2027-01-01T03:37:58.986768",
       "unit": "USD (ETC)",
       "icon": "⚙️",
       "category": "metals"
@@ -46,7 +46,7 @@
       "change_pct": 2.4132077670269823,
       "prev_close": 47.2400016784668,
       "name": "稀土ETF",
-      "updated": "2026-12-31T22:59:49.696121",
+      "updated": "2027-01-01T03:37:59.119889",
       "unit": "USD",
       "icon": "💎",
       "category": "metals"
@@ -56,7 +56,7 @@
       "change_pct": 5.605027167478397,
       "prev_close": 76.36000061035156,
       "name": "WTI原油",
-      "updated": "2026-12-31T22:59:49.838594",
+      "updated": "2027-01-01T03:37:59.240870",
       "unit": "USD/bbl",
       "icon": "🛢️",
       "category": "commodities"
@@ -64,39 +64,39 @@
     "BTCUSDT": {
       "error": true,
       "name": "BTC",
-      "updated": "2026-12-31T22:59:49.922839"
+      "updated": "2027-01-01T03:37:59.373724"
     },
     "ETHUSDT": {
       "error": true,
       "name": "ETH",
-      "updated": "2026-12-31T22:59:49.940259"
+      "updated": "2027-01-01T03:37:59.429601"
     },
     "CNY=X": {
-      "price": 6.654300212860107,
-      "change_pct": -0.7591120469151086,
+      "price": 6.664999961853027,
+      "change_pct": -0.5995381537985399,
       "prev_close": 6.7052001953125,
       "name": "USD/CNY",
-      "updated": "2026-12-31T22:59:50.048149",
+      "updated": "2027-01-01T03:37:59.547973",
       "unit": "",
       "icon": "🇨🇳",
       "category": "fx"
     },
     "JPY=X": {
-      "price": 162.75,
-      "change_pct": 0.008607541669221737,
-      "prev_close": 162.73599243164062,
+      "price": 162.86399841308594,
+      "change_pct": 0.269041757039295,
+      "prev_close": 162.427001953125,
       "name": "USD/JPY",
-      "updated": "2026-12-31T22:59:50.150196",
+      "updated": "2027-01-01T03:37:59.659043",
       "unit": "",
       "icon": "🇯🇵",
       "category": "fx"
     },
     "EURUSD=X": {
-      "price": 1.0539628267288208,
-      "change_pct": -0.8431707553960305,
-      "prev_close": 1.062925100326538,
+      "price": 1.0551862716674805,
+      "change_pct": -0.4273452834923949,
+      "prev_close": 1.059714913368225,
       "name": "EUR/USD",
-      "updated": "2026-12-31T22:59:50.267218",
+      "updated": "2027-01-01T03:37:59.767639",
       "unit": "",
       "icon": "🇪🇺",
       "category": "fx"
